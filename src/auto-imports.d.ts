@@ -87,6 +87,7 @@ declare global {
   const tools: typeof import('./router/index').tools
   const triggerRef: typeof import('vue').triggerRef
   const unref: typeof import('vue').unref
+  const useAiSoccer: typeof import('./composables/useAiSoccer').useAiSoccer
   const useApi: typeof import('./composables/useApi').useApi
   const useAttrs: typeof import('vue').useAttrs
   const useColorMetronome: typeof import('./composables/useColorMetronome').useColorMetronome
@@ -218,6 +219,7 @@ declare module 'vue' {
     readonly tools: UnwrapRef<typeof import('./router/index')['tools']>
     readonly triggerRef: UnwrapRef<typeof import('vue')['triggerRef']>
     readonly unref: UnwrapRef<typeof import('vue')['unref']>
+    readonly useAiSoccer: UnwrapRef<typeof import('./composables/useAiSoccer')['useAiSoccer']>
     readonly useApi: UnwrapRef<typeof import('./composables/useApi')['useApi']>
     readonly useAttrs: UnwrapRef<typeof import('vue')['useAttrs']>
     readonly useColorMetronome: UnwrapRef<typeof import('./composables/useColorMetronome')['useColorMetronome']>
